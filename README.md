@@ -1,22 +1,52 @@
-# 💼 Porfolio:
-- https://portfoliostephenlumban.vercel.app/
+<div align="center">
 
-# 💫 About Me:
-- 🌱 **Currently Working On:** Academic Outcome and Performance Prediction using Deep Learning 
-- 👨‍🎓 **Education:** Pursuing a degree in Computer Science at the University of Cebu.
-- 💻 **Learning:** Python Flask
+# Stephen Lumban
 
+**Business Intelligence & Solutions Specialist · Software & AI Automation Engineer**
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/lmbnstpn) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lumbanstephen) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lumbanstephen) 
+Building RAG & MCP-enabled applications, automated ETL pipelines, and full-stack internal tooling.
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliostephenlumban.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lumbanstephen) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/lmbnstpn) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lumbanstephen) [![PayPal](https://img.shields.io/badge/Support-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/lmbnstpn)
 
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=lumban-stephen&theme=one_dark_pro&hide_border=true)<br/>
+</div>
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/lmbnstpn) 
+---
 
+### What I'm Building & Shipped
 
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **RAG & MCP-Enabled Apps** | Context-aware AI applications and Model Context Protocol (MCP) servers connecting LLMs to warehouse data (e.g., Amazon Redshift) | Python, FastAPI, TypeScript, MCP, Redshift |
+| **Bank Reconciliation ETL Pipeline** | Automated ingestion, parsing, and matching pipelines for financial statements and internal ledger reconciliation | Python, SQL, AWS Lambda, Power Automate |
+| **Academic Outcome Prediction** | B.S. Computer Science thesis (University of Cebu, 2025) predicting student performance using Deep Learning | Python, NumPy |
+| **[tome-md](https://www.npmjs.com/package/tome-md)** | Published npm package for Markdown workflows | TypeScript, Node.js |
+| **[n8n-portfolio](https://github.com/lumban-stephen/n8n-portfolio)** | AI News Digest, Multimedia Content Engine & SEO Early Warning workflows | n8n, AI APIs |
+
+---
+
+### Tech Stack
+
+- **AI, Data & Cloud:** `MCP` · `RAG` · `AWS Lambda` · `Amazon Redshift` · `PostgreSQL` · `MySQL` · `Firebase` · `n8n` · `Power Automate`
+- **Languages & Querying:** `Python` · `TypeScript` · `JavaScript` · `SQL` · `PHP` · `CSS3`
+- **Frameworks & Testing:** `FastAPI` · `React` · `Next.js` · `Angular` · `React Router` · `Laravel` · `Playwright` · `NumPy` · `MUI` · `Bootstrap`
+- **Tools & Design:** `Git` · `NPM` · `Postman` · `Figma` · `Canva` · `Dribbble`
+
+---
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=lumban-stephen&theme=one_dark_pro&hide_border=true)
+
+<br/>
+
+![3D Contribution Graph](./profile-3d-contrib/profile-night-rainbow.svg)
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lumban-stephen/lumban-stephen/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lumban-stephen/lumban-stephen/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/lumban-stephen/lumban-stephen/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
